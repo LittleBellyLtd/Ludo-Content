@@ -1,1 +1,18 @@
-{"events":[]}
+{
+  "events": [
+    {
+      "id": "0-0-9001",
+      "revision": 1,
+      "release": "event-0-0-9001-r1",
+      "title": "Sky Rally",
+      "description": "Take to the skies with Pip! Claim your red panda pilot avatar for seven days.",
+      "banner": "banner.jpg",
+      "endUtc": "2030-01-01 00:00",
+      "validitySeconds": 604800,
+      "coins": 0,
+      "gems": 0,
+      "ads": 0,
+      "avatars": [{"id": "pip", "image": "pilot.png"}]
+    }
+  ]
+}
